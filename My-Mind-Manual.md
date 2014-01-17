@@ -42,7 +42,15 @@ A boolean (yes/no) status icon can be shown next to a node. It is possible to se
 ### Colors
 Once you assign a color to a node, all of its children (and their connector lines) will inherit it. Pick a color by clicking it in the right UI pane.
 
-## Editing nodes
+## Manipulating nodes
+Adding new nodes: **Insert** key inserts a new child; **Enter** key inserts a sibling.
+
+Removing nodes: **Delete** removes a node with all its children.
+
+Clipboard: **Ctrl+C/Ctrl+X/Ctrl+V** are working as expected, copying and moving nodes around.
+
+To swap with a previous/next sibling, hit **Ctrl+up/down arrows**. To switch sides (left/right), hit **Ctrl+left/right arrows* (this only works for direct descendants of the root node).
+
 
 ## Saving and loading maps
 There is a [[dedicated page|Saving and Loading]] for this topic.
@@ -50,3 +58,4 @@ There is a [[dedicated page|Saving and Loading]] for this topic.
 ## Other
 You can show/hide a quick help window by hitting the **?** key or by pressing the "Help" button. The right UI pane can be hidden by hitting the <strong>*</strong> key or by clicking the round arrow button in the right-bottom area.
 
+Undo/redo arbitrary number of actions using the **Ctrl+Z/Ctrl+Y** keys/
