@@ -24,6 +24,15 @@ Ctrl+S | Strike-through
 
 Hyperlinks are automatically detected and underlined.
 
+### Layout
+Individual nodes can use different layouting algorithms for their children. By default, the root node uses the _Map_ layout that gets inherited to all other nodes. You can override this by using the **LAYOUT** selectbox in the right UI pane.
+
+### Shapes
+Node shape can be changed using the **SHAPE** selectbox in the right UI pane.
+
+### Colors
+Once you assign a color to a node, all of its children (and their connector lines) will inherit it. Pick a color by clicking it in the right UI pane.
+
 
 ## Saving and loading maps
 
