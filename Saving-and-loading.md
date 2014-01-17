@@ -8,5 +8,11 @@ Some storage backends allow working with multiple file formats: native MyMind fo
 ## Browser storage
 Browsers storage (AKA WebStorage) is a fast way to store maps locally. These maps cannot be shared for obvious reasons.
 
-## Browser storage
-Browsers storage (AKA WebStorage) is a fast way to store maps locally. These maps cannot be shared for obvious reasons.
+## Firebase
+Maps can be stored in a [[Firebase|https://www.firebaseio.com/]] database. It is up to the user to create and configure a Firebase name, as well as any optional authentication methods.
+
+## Google Drive
+If you choose this backend, you will be prompted to log-in to Google and allow My Mind to access your GDrive files. Saved maps can be then opened directly from the Google Drive UI; it is also possible to create new maps directly from the Drive.
+
+## File
+Local filesystem can be accessed for both reading and writing maps. This backend does not generate permalinks, as it is not (yet?) possible to automatically read local files from within a web browser.
