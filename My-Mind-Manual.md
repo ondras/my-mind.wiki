@@ -58,4 +58,4 @@ There is a [[dedicated page|Saving and Loading]] for this topic.
 ## Other
 You can show/hide a quick help window by hitting the **?** key or by pressing the "Help" button. The right UI pane can be hidden by hitting the <strong>*</strong> key or by clicking the round arrow button in the right-bottom area.
 
-Undo/redo arbitrary number of actions using the **Ctrl+Z/Ctrl+Y** keys/
+Undo/redo arbitrary number of actions using the **Ctrl+Z/Ctrl+Y** keys.
