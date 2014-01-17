@@ -31,20 +31,19 @@ Individual nodes can use different layouting algorithms for their children. By d
 Node shape can be changed using the **SHAPE** selectbox in the right UI pane.
 
 ### Values
-Every node can contain a numerical value. This value is independent of the node's text. Node values are displayed in parentheses.
-
-You can also assign a mathematical function (currently: **sum**, **avg**, **max**, **min**) as a value: this allows for easy aggregation of children's values.
+Every node can contain a numerical value. This value is independent of the node's text. Node values are displayed in parentheses. You can also assign a mathematical function (currently: **sum**, **avg**, **max**, **min**) as a value: this allows for easy aggregation of children's values.
 
 To set a value, either use the **VALUE** selectbox in the right UI page or press the **V** key.
 
 ### Status
-A boolean (yes/no) status icon can be shown next to a node. It is possible to set such status in an explicit manner, or to compute it automatically, based on child statuses. Use the **STATUS** selectbox in the right UI or **Y/N/M** keys to do so.
+A boolean (yes/no) status icon can be shown next to a node. It is possible to set such status in an explicit manner or to compute it automatically, based on child statuses. Use the **STATUS** selectbox in the right UI or **Y/N/M** keys to do so.
 
 
 ### Colors
 Once you assign a color to a node, all of its children (and their connector lines) will inherit it. Pick a color by clicking it in the right UI pane.
 
-
 ## Saving and loading maps
 
 ## Other
+You can show/hide a quick help window by hitting the **?** key or by pressing the "Help" button. The right UI pane can be hidden by hitting the <strong>*</strong> key or by clicking the round arrow button in the right-bottom area.
+
