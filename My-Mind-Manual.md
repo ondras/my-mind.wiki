@@ -21,6 +21,7 @@ Ctrl+B | Bold
 Ctrl+I | Italic
 Ctrl+U | Underline
 Ctrl+S | Strike-through
+Ctrl+Enter, Shift+Enter | Forced line break
 
 Hyperlinks are automatically detected and underlined.
 
