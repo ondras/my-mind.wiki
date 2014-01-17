@@ -42,7 +42,10 @@ A boolean (yes/no) status icon can be shown next to a node. It is possible to se
 ### Colors
 Once you assign a color to a node, all of its children (and their connector lines) will inherit it. Pick a color by clicking it in the right UI pane.
 
+## Editing nodes
+
 ## Saving and loading maps
+There is a [[dedicated page|Saving and Loading]] for this topic.
 
 ## Other
 You can show/hide a quick help window by hitting the **?** key or by pressing the "Help" button. The right UI pane can be hidden by hitting the <strong>*</strong> key or by clicking the round arrow button in the right-bottom area.
