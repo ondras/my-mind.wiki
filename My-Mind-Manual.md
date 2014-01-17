@@ -1,3 +1,5 @@
+[[_TOC_]]
+
 This page documents the basic usage of the [My Mind](https://github.com/ondras/my-mind/) application.
 
 ## Moving around
