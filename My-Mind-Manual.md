@@ -49,7 +49,7 @@ Removing nodes: **Delete** removes a node with all its children.
 
 Clipboard: **Ctrl+C/Ctrl+X/Ctrl+V** are working as expected, copying and moving nodes around.
 
-To swap with a previous/next sibling, hit **Ctrl+up/down arrows**. To switch sides (left/right), hit **Ctrl+left/right arrows* (this only works for direct descendants of the root node).
+To swap with a previous/next sibling, hit **Ctrl+up/down**. To switch sides (left/right), hit **Ctrl+left/right** (this only works for direct descendants of the root node using a Map layout).
 
 
 ## Saving and loading maps
