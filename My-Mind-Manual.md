@@ -11,7 +11,7 @@ There is always one node selected. All node-related operations apply to this nod
 Clicking a node to select it is the most straightforward approach. Keyboard **arrows** select its children, siblings and parent node with respect to topology. **Home** key selects the root node, **backspace** moves the selection to the parent node.
 
 ## Editing nodes
-Node contents are edited in-place via a tiny WYSIWYG feature. Enter the edit mode either by double-clicing a node, or by pressing **spacebar**. The **F2** key does the same thing.
+Node contents are edited in-place via a tiny WYSIWYG feature. Enter the edit mode either by double-clicking a node, or by pressing **spacebar**. The **F2** key does the same thing.
 
 Once you begin editing a node, you can apply various styling to the selected text:
 
