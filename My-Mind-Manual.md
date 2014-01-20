@@ -37,7 +37,7 @@ Every node can contain a numerical value. This value is independent of the node'
 To set a value, either use the **VALUE** selectbox in the right UI page or press the **V** key.
 
 ### Status
-A boolean (yes/no) status icon can be shown next to a node. It is possible to set such status in an explicit manner or to compute it automatically, based on child statuses. Use the **STATUS** selectbox in the right UI or **Y/N/M** keys to do so.
+A boolean (yes/no) status icon can be shown next to a node. It is possible to set this status in an explicit manner or to compute it automatically, based on child statuses. Use the **STATUS** selectbox in the right UI or **Y/N/M** keys to do so.
 
 
 ### Colors
