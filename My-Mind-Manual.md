@@ -26,7 +26,7 @@ Ctrl+Enter, Shift+Enter | Forced line break
 Hyperlinks are automatically detected and underlined.
 
 ### Layout
-Individual nodes can use different layout algorithms for their children. By default, the root node uses the _Map_ layout that gets inherited to all other nodes. You can override this by using the **LAYOUT** selectbox in the right UI pane.
+Individual nodes can use different layout algorithms for their children. By default, the root node uses the _Map_ layout that is inherited by all other nodes. You can override this by using the **LAYOUT** selectbox in the right UI pane.
 
 ### Shapes
 Node shape can be changed using the **SHAPE** selectbox in the right UI pane.
