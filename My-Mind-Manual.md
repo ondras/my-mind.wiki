@@ -26,18 +26,18 @@ Ctrl+Enter, Shift+Enter | Forced line break
 Hyperlinks are automatically detected and underlined.
 
 ### Layout
-Individual nodes can use different layout algorithms for their children. By default, the root node uses the _Map_ layout that is inherited by all other nodes. You can override this by using the **LAYOUT** selectbox in the right UI pane.
+Individual nodes can use different layout algorithms for their children. By default, the root node uses the _Map_ layout that is inherited by all other nodes. You can override this by using the **LAYOUT** drop-down in the right UI pane.
 
 ### Shapes
-Node shape can be changed using the **SHAPE** selectbox in the right UI pane.
+Node shape can be changed using the **SHAPE** drop-down in the right UI pane.
 
 ### Values
 Every node can contain a numerical value. This value is independent of the node's text. Node values are displayed in parentheses. You can also assign a mathematical function (currently: **sum**, **avg**, **max**, **min**) as a value: this allows for easy aggregation of children's values.
 
-To set a value, either use the **VALUE** selectbox in the right UI page or press the **V** key.
+To set a value, either use the **VALUE** drop-down in the right UI page or press the **V** key.
 
 ### Status
-A boolean (yes/no) status icon can be shown next to a node. It is possible to set this status in an explicit manner or to compute it automatically, based on child statuses. Use the **STATUS** selectbox in the right UI or **Y/N/M** keys to do so.
+A boolean (yes/no) status icon can be shown next to a node. It is possible to set this status in an explicit manner or to compute it automatically, based on child statuses. Use the **STATUS** drop-down in the right UI or **Y/N/M** keys to do so.
 
 
 ### Colors
