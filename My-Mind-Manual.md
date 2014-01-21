@@ -44,7 +44,7 @@ A boolean (yes/no) status icon can be shown next to a node. It is possible to se
 Once you assign a color to a node, all of its children (and their connector lines) will inherit it. Pick a color by clicking it in the right UI pane.
 
 ## Manipulating nodes
-Adding new nodes: **Insert** key inserts a new child; **Enter** key inserts a sibling.
+Adding new nodes: **Insert** (or **Tab**) key inserts a new child; **Enter** key inserts a sibling.
 
 Removing nodes: **Delete** removes a node with all its children.
 
