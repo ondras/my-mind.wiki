@@ -5,6 +5,8 @@ Once you save or load a map, the currently used backend name is stored in the UR
 ### File formats
 Some storage backends allow working with multiple file formats: native MyMind format, MindMup JSON, FreeMind XML and MindMap Architect XML. These can be both loaded and saved.
 
+The "Save" dialog also allows you to [[save the map as an image|Creating map images]].
+
 ### Browser storage
 Browsers storage (AKA WebStorage) is a fast way to store maps locally. These maps cannot be shared for obvious reasons.
 
