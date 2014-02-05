@@ -18,3 +18,6 @@ If you choose this backend, you will be prompted to log-in to Google and allow M
 
 ### File
 Local filesystem can be accessed for both reading and writing maps. This backend does not generate permalinks, as it is not (yet?) possible to automatically read local files from within a web browser.
+
+### Generic WebDAV
+A generic REST API can be accessed (via GET/POST requests) using this backend. Just specify an URL for HTTP requests. 
