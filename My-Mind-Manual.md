@@ -5,6 +5,8 @@ You can move the map around using the **W/A/S/D** keys or by dragging the map ba
 
 To zoom the map (adjust text size), use the **+/-** keys or the mouse wheel. You can center the map by pressing the **End** key.
 
+Nodes can be folded (collapsed) to save some space; a folded node does not show its children. Instead, an "unfold" icon is visible. To fold a node, hit the **F** key or click the blue plus/minus sign next to an active node.
+
 ## Selecting nodes 
 There is always one node selected. All node-related operations apply to this node. There are multiple ways of selecting a node.
 
