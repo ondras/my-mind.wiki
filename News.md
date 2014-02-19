@@ -1,5 +1,8 @@
 ## My Mind News
 
+### 19.2.2014
+  - Uploading to Google Drive without extension, proper File Picker filtering
+
 ### 17.2.2014
   - Official [Twitter account](https://twitter.com/my_mind_app)
   - This page
