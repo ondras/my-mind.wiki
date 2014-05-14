@@ -9,9 +9,6 @@
 ### 15.3.2014
   - New sample mind map (http://ondra.dev/projects/my-mind/?url=examples%2FGoldfish.mymind)
 
-### 15.3.2014
-  - New sample mind map (http://ondra.dev/projects/my-mind/?url=examples%2FGoldfish.mymind)
-
 ### 19.2.2014
   - Uploading to Google Drive without extension, proper File Picker filtering
 
