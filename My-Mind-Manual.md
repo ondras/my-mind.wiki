@@ -65,3 +65,5 @@ There is a [[dedicated page|Creating map images]] for this topic.
 You can show/hide a quick help window by hitting the **?** key or by pressing the "Help" button. The right UI pane can be hidden by hitting the asterisk (<strong>*</strong>) key or by clicking the round arrow button in the bottom-right area.
 
 Undo/redo arbitrary number of actions using the **Ctrl+Z/Ctrl+Y** keys.
+
+Right-clicking (or a "tap-for-a-longer-time") operation opens up the context menu. This is suitable for keyboard-less control.
