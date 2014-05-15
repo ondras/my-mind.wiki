@@ -1,5 +1,8 @@
 ## My Mind News
 
+### 15.5.2014
+  - Renamed "maybe" (hotkey `m`) to "computed" (hotkey `c`)
+
 ### 14.5.2014
   - Context menu, touch device support
 
