@@ -13,6 +13,8 @@ Browsers storage (AKA WebStorage) is a fast way to store maps locally. These map
 ### Firebase
 Maps can be stored in a [[Firebase|https://www.firebaseio.com/]] database. It is up to the user to create and configure a Firebase name, as well as any optional authentication methods.
 
+Maps in Firebase are synced in real-time, which means that multiple users can edit them and their changes will be auto-propagated to all collaborators.
+
 ### Google Drive
 If you choose this backend, you will be prompted to log-in to Google and allow My Mind to access your GDrive files. Saved maps can be then opened directly from the Google Drive UI; it is also possible to create new maps directly from the Drive.
 
