@@ -1,5 +1,8 @@
 ## My Mind News
 
+### 3.7.2014
+  - Realtime synchronization for Firebase backend!
+
 ### 15.5.2014
   - Renamed "maybe" (hotkey `m`) to "computed" (hotkey `c`)
 
