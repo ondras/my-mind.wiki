@@ -50,7 +50,7 @@ Adding new nodes: **Insert** (or **Tab**) key inserts a new child; **Enter** key
 
 Removing nodes: **Delete** removes a node with all its children.
 
-Clipboard: **Ctrl+C/Ctrl+X/Ctrl+V** are working as expected, copying and moving nodes around.
+Clipboard: **Ctrl+C/Ctrl+X/Ctrl+V** are working as expected, copying and moving nodes around. You can even copy/paste to/from an external application; simple tab-indented serialization is used.
 
 To swap with a previous/next sibling, hit **Ctrl+up/down**. To switch sides (left/right), hit **Ctrl+left/right** (this only works for direct descendants of the root node using a Map layout).
 
