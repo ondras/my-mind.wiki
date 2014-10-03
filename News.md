@@ -1,5 +1,8 @@
 ## My Mind News
 
+### 3.10.2014
+  - Cooperation with system clipboard; plain-text serialization
+
 ### 3.7.2014
   - Realtime synchronization for Firebase backend!
 
