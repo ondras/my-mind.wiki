@@ -1,3 +1,7 @@
+**NEW: Saving images can be also done [[client-side|client-side-images]]! At least in Firefox.**
+
+# Creating map images
+
 [[My Mind|https://github.com/ondras/my-mind]] allows exporting to an image. This is a complicated process which requires a server-side backend to work properly. This page explains how saving to an image works.
 
 ## Main workflow
