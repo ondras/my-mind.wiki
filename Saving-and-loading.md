@@ -7,7 +7,7 @@ Some storage backends allow working with multiple file formats: native MyMind fo
 
 You can save your map in a simple, tab-indented plaintext file. Re-loading this file works, but will obviously result in loss of certain metadata.
 
-The "Save" dialog also allows you to [[save the map as an image|Creating map images]].
+The "Save" dialog also allows you to [[save the map as an image|Creating map images]], although it is now preferred to [[create the image locally using Firefox Devtools|Saving-images-client-side]].
 
 ### Browser storage
 Browsers storage (AKA WebStorage) is a fast way to store maps locally. These maps cannot be shared for obvious reasons.
