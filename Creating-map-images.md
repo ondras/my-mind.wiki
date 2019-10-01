@@ -1,4 +1,4 @@
-**NEW: Saving images can be also done [[client-side|client-side-images]]! At least in Firefox.**
+**NEW: Saving images can be also done [[client-side|Saving-images-client-side]]! At least in Firefox.**
 
 # Creating map images
 
