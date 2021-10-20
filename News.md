@@ -1,5 +1,8 @@
 ## My Mind News
 
+### 20.10.2021
+  - Starting major refactoring efforts
+
 ### 3.10.2014
   - Cooperation with system clipboard; plain-text serialization
 
