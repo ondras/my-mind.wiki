@@ -59,7 +59,7 @@ To swap with a previous/next sibling, hit **Ctrl+up/down**. To switch sides (lef
 There is a [[dedicated page|Saving and loading]] for this topic.
 
 ## Creating map images
-There is a [[dedicated page|Saving-images-client-side]] for this topic.
+There is a [[dedicated page|Creating-map-images]] for this topic.
 
 ## Other
 You can show/hide a quick help window by hitting the **?** key or by pressing the "Help" button. The right UI pane can be hidden by hitting the asterisk (<strong>*</strong>) key or by clicking the round arrow button in the bottom-right area.
